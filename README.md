@@ -20,7 +20,7 @@ Lyon · Bachelor Informatique – Gaming Campus · Stage dès le 26/04, 2 mois m
 
 ### Le projet
 
-Reverbs est un puzzle-platformer 2D développé en C++ sur un moteur maison, par un studio étudiant de 13 personnes : 6 développeurs, 3 artistes et 4 étudiants en business. Le joueur incarne un musicien qui utilise les capacités de trois animaux (renard, grenouille, singe) pour progresser dans les niveaux. *[À compléter : une phrase sur le principe de jeu]*
+Reverbs est un puzzle-platformer 2D développé en C++ sur un moteur maison, par un studio étudiant de 13 personnes : 6 développeurs, 3 artistes et 4 étudiants en business. Le joueur incarne un musicien qui utilise les capacités de trois animaux (renard, grenouille, singe) pour progresser dans les niveaux.
 
 ### Mon rôle : Lead Développeur
 
