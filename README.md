@@ -41,7 +41,11 @@ Reverbs est un puzzle-platformer 2D développé en C++ sur un moteur maison, par
 
 ### Difficultés et apprentissages
 
-*[À compléter : une difficulté rencontrée, comment tu l'as gérée, et ce que tu ferais différemment.]*
+**Arbitrer pour livrer à temps.** À l'approche du rendu, toutes les fonctionnalités prévues ne pouvaient pas être terminées. J'ai choisi de mettre de côté 8 tâches techniques sur 59 (inertie des déplacements, collisions continues, défilement parallaxe, sauvegarde et chargement des niveaux dans l'éditeur…) pour concentrer l'équipe sur le cœur du jeu et livrer une vertical slice stable et jouable.
+
+Ce projet m'a appris qu'un bon backlog ne sert pas seulement à répartir le travail : en estimant et en priorisant chaque tâche dès le départ, on sait exactement quoi couper quand le temps manque, sans mettre le projet en danger.
+
+*[À compléter : ce que tu ferais différemment la prochaine fois.]*
 
 ## Chef d'équipe – Viticulture
 
