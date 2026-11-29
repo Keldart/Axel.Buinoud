@@ -1,178 +1,125 @@
 # Axel Buinoud
 
-**Game Developer | Future Technical Lead**
+**Développeur C++ Jeux vidéo · Orienté Lead Programmer**
 
-> Transmettre des émotions est ce qui me motive dans la création. C'est ce qui m'a conduit vers le développement de jeux vidéo : concevoir des expériences capables de créer une véritable connexion avec les joueurs.
->
-> Je développe aujourd'hui mes compétences techniques avec un objectif à long terme : évoluer vers un rôle de Technical Lead et, à terme, manager des équipes de développeurs. Pour moi, comprendre la technique est essentiel pour pouvoir accompagner une équipe, prendre des décisions pertinentes et faire avancer un projet collectivement.
+Lyon · Bachelor Informatique – Gaming Campus · Stage dès le 26/04, 2 mois minimum
 
----
+> Transmettre des émotions est ce qui me motive dans la création, et c'est ce qui m'a mené au développement de jeux vidéo. Je renforce aujourd'hui mes compétences techniques avec un objectif : devenir Lead Programmer, car comprendre la technique est essentiel pour accompagner une équipe et faire avancer un projet.
 
-# About Me
-
-Je suis actuellement en deuxième année de **Bachelor Informatique – G.Tech au Gaming Campus de Lyon**, avec une spécialisation orientée vers le développement de jeux vidéo.
-
-Je m'intéresse particulièrement à la conception de systèmes de jeu, à l'architecture logicielle et à la gestion de projets.
-
-Mon objectif professionnel est d'évoluer progressivement du développement vers des responsabilités de **Technical Lead**, puis vers le management d'équipes de développeurs.
-
-Je souhaite conserver une solide compréhension technique afin de pouvoir comprendre les problématiques rencontrées par les développeurs, participer aux décisions d'architecture et accompagner efficacement une équipe.
+[Me contacter](#contact) · [GitHub](https://github.com/Keldart)
 
 ---
 
-# Technical Skills
+# Management d'équipe
 
-## Programming
+## Lead Développeur – Mini Studio « Reverbs »
 
-* C++
+*Mars 2026 · Gaming Campus · Puzzle game / metroidvania 2D – C++, moteur custom*
 
-## Game Development
+* Encadrement d'une équipe de 6 développeurs au sein d'un studio de 13 personnes (dev, art, business)
+* Découpage du projet en fonctionnalités, répartition et priorisation des tâches
+* Coordination avec les leads artistique et chef de projet pour tenir la roadmap
+* Livraison d'une vertical slice jouable en 3 semaines, avec éditeur de niveau
 
-* SFML
-* SDL
-* Unreal Engine — En apprentissage
-* Tiled
+## Chef d'équipe – Viticulture
 
-## Development Tools
+*Étés 2023, 2024 et 2026*
 
-* Visual Studio
-* GitHub
-* Git
-* Blender — En apprentissage
+* Organisation des équipes au quotidien : placement des saisonniers, gestion des pauses
+* Maintien de la motivation et du rythme lors des vendanges
 
----
+## Compétences management
 
-# Game Engine Development
-
-Je développe actuellement un **moteur de jeu personnel en C++**, conçu pour être réutilisable sur plusieurs projets.
-
-Le moteur est encore en développement et constitue avant tout un moyen d'approfondir mes connaissances en architecture logicielle et en conception de systèmes de jeu.
-
-Les principaux systèmes travaillés sont :
-
-* Entity Component System
-* Input Management
-* Rendering
-* Physics
-* Collision Detection
-
-L'objectif est de construire progressivement une architecture modulaire et réutilisable pouvant servir de base à différents projets.
+| Organisation | Outils | Savoir-être |
+|---|---|---|
+| Découpage et priorisation des tâches | Trello | Leadership |
+| Suivi de roadmap | ClickUp | Communication |
+| Coordination pluridisciplinaire | Kanban / Agile | Motivation d'équipe |
+| Répartition du travail | Git (workflow d'équipe) | Résolution de problèmes |
 
 ---
 
-# Projects
+# Développement
 
-Cette section sera progressivement complétée avec mes différents projets personnels et scolaires.
+## Compétences techniques
 
-## Kell's Ocean
+| Langage | Moteurs & librairies | Outils |
+|---|---|---|
+| C++ | SFML · SDL · moteurs custom | Visual Studio |
+| | Unreal Engine *(en apprentissage)* | Git · GitHub |
+| | Tiled | Blender *(en apprentissage)* |
 
-**2D Metroidvania — C++ / SFML**
+**Domaines :** architecture logicielle · machines à états · IA de jeu · gestion de scènes · UI · algorithmes
 
-Kell's Ocean est un projet personnel de jeu vidéo prenant place dans un univers sous-marin.
+## Projets
 
-Le projet combine exploration, combat, puzzles et progression basée sur l'acquisition de nouvelles capacités.
+### CyberPuck – Shuffle Puck 3D
 
-### Technologies
+*Octobre 2026 · Jeu de palet 3D au style cyberpunk – C++, moteur cpu-engine – binôme, 2 semaines*
 
-`C++` `SFML` `Tiled` `Custom Engine`
+`C++` `3D` `IA` `State Machine`
 
-### Focus
+* Conception d'une machine à états générique et réutilisable (C++ templates)
+* IA adverse à 3 comportements : contrôle, attaque, repli
+* Architecture des scènes : menu, jeu, pause, crédits, victoire/défaite
+* Interface utilisateur et score
 
-* Game Architecture
-* Gameplay Systems
-* Entity Component System
-* Collision Detection
-* Input Management
-* 2D Rendering
+### Plumber Game – Jeu de puzzle
 
----
+*Avril 2026 · Jeu de tuyaux à faire pivoter pour guider l'eau – C++, SFML – 1-2 jours*
 
-## Custom Game Engine
+`C++` `SFML` `Algorithmie`
 
-**C++ Game Engine**
+* Algorithme de parcours de grille récursif (DFS) pour calculer l'écoulement en temps réel
+* Rotation des connexions par arithmétique modulo, pièces verrouillées
+* 3 niveaux à difficulté croissante, déblocage progressif et système d'étoiles
+* Gestion des scènes, animations sprite-sheet, musique et curseur personnalisés
 
-Développement d'un moteur de jeu personnel pensé pour être réutilisable sur plusieurs projets.
+### Dodge The Squares – Jeu d'arcade
 
-Le moteur me permet d'approfondir mes connaissances en architecture logicielle et de mieux comprendre les différents systèmes nécessaires au fonctionnement d'un jeu.
+*Avril 2026 · Jeu de survie où l'on esquive des projectiles – C++, SFML – 1-2 jours*
 
-### Technologies
+`C++` `SFML` `Gameplay`
 
-`C++` `SFML`
+* Projectiles qui ciblent le joueur à leur apparition, puis rebondissent sur les murs et entre eux
+* Difficulté progressive : vitesse croissante, apparitions de plus en plus rapprochées
+* Hitbox qui s'adapte à l'orientation du sprite
+* Boucle de jeu complète : vies, score, game over, restart
 
-### Systems
+### En cours : moteur de jeu personnel
 
-* Entity Component System
-* Rendering
-* Input
-* Physics
-* Collision Detection
+`C++` `SFML` `ECS`
 
----
-
-## Academic Projects
-
-Cette section accueillera progressivement mes différents projets réalisés durant ma formation au Gaming Campus.
-
----
-
-# Project Management
-
-En parallèle du développement, je m'intéresse à la gestion et à l'organisation des projets.
-
-J'ai notamment travaillé avec :
-
-* Trello
-* ClickUp
-* Kanban
-
-J'ai également eu l'occasion de diriger et d'organiser une équipe dans le cadre du projet **MiniStudio**.
-
-Cette expérience m'a permis de développer mon intérêt pour la coordination d'équipe, la répartition du travail et le suivi de projet.
-
-À long terme, je souhaite approfondir ces compétences afin d'évoluer vers des responsabilités de Technical Lead et de management.
+Moteur 2D modulaire pour approfondir l'architecture logicielle : Entity Component System, rendu, inputs, collisions.
 
 ---
 
-# Education
+# Formation
 
-## Gaming Campus — Lyon
+**Bachelor Informatique, option jeux vidéo** – Gaming Campus, Lyon · *2025 – 2027*
 
-**Bachelor Informatique — G.Tech**
+Formation par projets en studio : C++, moteurs custom, 2D/3D, équipes pluridisciplinaires.
 
-Deuxième année
-
-Formation orientée vers le développement informatique et le développement de jeux vidéo.
+**Prépa Cinéma d'animation & Arts visuels** – Bellecour École, Lyon · *2024 – 2025*
 
 ---
 
-# Soft Skills
+# En dehors du code
 
-* Teamwork
-* Project Organization
-* Problem Solving
-* Autonomy
-* Leadership
-* Continuous Learning
-* Creativity
+**Escalade** – chercher la bonne prise, recommencer jusqu'à passer la voie. Un peu comme débugger.
 
----
+**Montagne** – mon endroit pour décrocher des écrans et prendre de la hauteur.
 
-# Career Goal
-
-**Game Developer → Technical Lead → Technical Management**
-
-Mon objectif est de construire une solide expérience en développement de jeux vidéo avant d'évoluer progressivement vers des responsabilités techniques et managériales.
-
-Je souhaite à terme diriger une équipe de développeurs, en combinant compréhension technique, organisation, communication et management.
+**Art** – peinture, 2D, 3D, cinéma d'animation : ce qui m'a donné envie de créer des jeux.
 
 ---
 
 # Contact
 
-**Email:** [buinoud.axel@gmail.com](mailto:buinoud.axel@gmail.com)
+**E-mail :** [buinoud.axel@gmail.com](mailto:buinoud.axel@gmail.com)
 
-**Portfolio:** [keldart.github.io/Axel.Buinoud](https://keldart.github.io/Axel.Buinoud/)
+**LinkedIn :** [mon profil](#) <!-- remplacer # par le lien de ton profil -->
 
-**GitHub:** [github.com/Keldart](https://github.com/Keldart)
+**GitHub :** [personnel](https://github.com/Keldart) · [GitHub Gaming Campus](https://github.com/abuinoud-beep)
 
-**Gaming Campus GitHub:** [github.com/abuinoud-beep](https://github.com/abuinoud-beep)
+**Permis B**
