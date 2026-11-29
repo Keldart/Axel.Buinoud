@@ -45,6 +45,7 @@ Reverbs est un puzzle-platformer 2D développé en C++ sur un moteur maison, par
 
 Ce projet m'a appris qu'un bon backlog ne sert pas seulement à répartir le travail : en estimant et en priorisant chaque tâche dès le départ, on sait exactement quoi couper quand le temps manque, sans mettre le projet en danger.
 
+
 ## Chef d'équipe – Viticulture
 
 *Étés 2023, 2024 et 2026*
@@ -83,10 +84,17 @@ Ce projet m'a appris qu'un bon backlog ne sert pas seulement à répartir le tra
 
 `C++` `3D` `IA` `State Machine`
 
+![Gameplay de CyberPuck](cyberpuck-gameplay.gif)
+
 * Conception d'une machine à états générique et réutilisable (C++ templates)
 * IA adverse à 3 comportements : contrôle, attaque, repli
 * Architecture des scènes : menu, jeu, pause, crédits, victoire/défaite
 * Interface utilisateur et score
+
+| | |
+|---|---|
+| ![Menu principal](cyberpuck-menu.jpg) | ![Caméra d'introduction](cyberpuck-intro.jpg) |
+| ![Menu pause](cyberpuck-pause.jpg) | ![Écran de défaite](cyberpuck-defaite.jpg) |
 
 ### Plumber Game – Jeu de puzzle
 
@@ -94,10 +102,16 @@ Ce projet m'a appris qu'un bon backlog ne sert pas seulement à répartir le tra
 
 `C++` `SFML` `Algorithmie`
 
+![Gameplay de Plumber Game](plumber-gameplay.gif)
+
 * Algorithme de parcours de grille récursif (DFS) pour calculer l'écoulement en temps réel
 * Rotation des connexions par arithmétique modulo, pièces verrouillées
 * 3 niveaux à difficulté croissante, déblocage progressif et système d'étoiles
 * Gestion des scènes, animations sprite-sheet, musique et curseur personnalisés
+
+| | |
+|---|---|
+| ![Niveau 3 en cours de résolution](plumber-niveau3.jpg) | ![Écran de fin avec 3 étoiles](plumber-victoire.jpg) |
 
 ### Dodge The Squares – Jeu d'arcade
 
@@ -105,10 +119,16 @@ Ce projet m'a appris qu'un bon backlog ne sert pas seulement à répartir le tra
 
 `C++` `SFML` `Gameplay`
 
+![Gameplay de Dodge The Squares](dodge-gameplay.gif)
+
 * Projectiles qui ciblent le joueur à leur apparition, puis rebondissent sur les murs et entre eux
 * Difficulté progressive : vitesse croissante, apparitions de plus en plus rapprochées
 * Hitbox qui s'adapte à l'orientation du sprite
 * Boucle de jeu complète : vies, score, game over, restart
+
+| | |
+|---|---|
+| ![Partie en cours](dodge-jeu.jpg) | ![Écran de game over](dodge-gameover.jpg) |
 
 ### En cours : moteur de jeu personnel
 
