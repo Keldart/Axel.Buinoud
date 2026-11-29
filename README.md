@@ -14,12 +14,34 @@ Lyon · Bachelor Informatique – Gaming Campus · Stage dès le 26/04, 2 mois m
 
 ## Lead Développeur – Mini Studio « Reverbs »
 
-*Mars 2026 · Gaming Campus · Puzzle game / metroidvania 2D – C++, moteur custom*
+*Mars 2026 · Gaming Campus · Puzzle game / metroidvania 2D – C++, moteur custom – 3 semaines*
 
-* Encadrement d'une équipe de 6 développeurs au sein d'un studio de 13 personnes (dev, art, business)
-* Découpage du projet en fonctionnalités, répartition et priorisation des tâches
-* Coordination avec les leads artistique et chef de projet pour tenir la roadmap
-* Livraison d'une vertical slice jouable en 3 semaines, avec éditeur de niveau
+![Gameplay de Reverbs](images/reverbs-gameplay.gif)
+
+### Le projet
+
+Reverbs est un puzzle-platformer 2D développé en C++ sur un moteur maison, par un studio étudiant de 13 personnes : 6 développeurs, 3 artistes et 4 étudiants en business. Le joueur incarne un musicien qui utilise les capacités de trois animaux (renard, grenouille, singe) pour progresser dans les niveaux. *[À compléter : une phrase sur le principe de jeu]*
+
+### Mon rôle : Lead Développeur
+
+* Encadrement de l'équipe de développement (5 développeurs) et coordination avec le chef de projet et le lead artistique
+* Construction du backlog technique : 59 tâches découpées en deux pôles, **moteur** et **gameplay**, chacune estimée, notée en difficulté et priorisée
+* Répartition des tâches et suivi quotidien de l'avancement sur Trello, réunions régulières entre leads
+* Recensement des disponibilités des 13 membres pour planifier les temps de travail en commun
+
+### Ce que l'équipe a livré
+
+* **Moteur :** game loop à pas de physique fixe, physique (gravité, vélocité, impulsions), collisions AABB, caméra avec suivi et limites, système d'animation, gestionnaire d'assets, chargement de niveaux
+* **Éditeur de niveau :** format de données, grille, placement de tuiles
+* **Gameplay :** contrôleur joueur (clavier et manette), système de capacités des animaux, système d'entrées musicales avec validation de séquences, interactions avec les statues
+
+| | | |
+|---|---|---|
+| ![Interaction avec une statue](images/reverbs-statue.jpg) | ![Exploration d'un niveau](images/reverbs-niveau.jpg) | ![Choix de l'animal](images/reverbs-animaux.jpg) |
+
+### Difficultés et apprentissages
+
+*[À compléter : une difficulté rencontrée, comment tu l'as gérée, et ce que tu ferais différemment.]*
 
 ## Chef d'équipe – Viticulture
 
